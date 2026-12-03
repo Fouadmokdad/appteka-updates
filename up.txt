@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 1183,
-  "latestVersionName": "23.2.1 (1183)",
-  "downloadUrl": "https://appteka.store/app/470r340201",
-  "title": "Appteka Rebuild 23.2.1",
-  "message": "🚀 WHAT'S NEW IN v23.2.1\n\n🛠 FIXES & STABILITY\n\n• Improved Screen-State Saving for Large App Lists and Posts\n• Improved App Details Refresh, Loading, and Retry Handling\n• Reduced Flashing During Download Progress Updates\n• Added an App Details Compatibility Fix for Android 8.1\n\n✨ UI IMPROVEMENTS\n\n• Redesigned Floating Pill Bottom Navigation\n• Active Indicator Follows Your Selected Accent Color\n• Improved Light and Dark Theme Contrast\n• Better Navigation Spacing and System-Bar Insets\n• Long Update Notes Are Now Scrollable, with Update and Later Always Visible\n\n📦 SMALLER APK\n\n• Optimized the About Logo to Reduce App Size"
+  "latestVersionCode": 1212,
+  "latestVersionName": "24.0 (1212)",
+  "downloadUrl": "https://appteka.store/app/e37r345735",
+  "title": "Appteka Rebuild 24.0",
+  "message": "🚀 WHAT'S NEW IN v24.0\n\n• Smarter installs inside the app, with a Continue button when Android asks\n• Versions grouped by edition, with updates only within your edition\n• Edition and exact-build ratings\n• One-tap updates from the Installed list\n• Fixes for Android TV and devices without a browser"
 }
